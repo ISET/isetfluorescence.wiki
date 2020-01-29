@@ -7,7 +7,7 @@
 The repository contains tools for estimating fluorescence signals for a variety of biological fluorophores.  The tool is built to work with the ISETCam and ISET3d software repositories.  
 
 <p align="center">
-<img src="https://github.com/iset/isetfluorescence/wiki/images/elastin.pdf" width="384" height="384">
+<img src="https://github.com/iset/isetfluorescence/wiki/images/elastin.png" width="384" height="384">
 </p>
 
 ## Origins
