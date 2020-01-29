@@ -1,13 +1,14 @@
-<p align="center">
-<img src="https://github.com/iset/isetfluorescence/wiki/images/MCC.jpg" width="384" height="384">
-</p>
-
-
 ## ISETFluorescence
-The repository contains tools for estimating fluorescence signals for a variety of biological fluorophores.  The tool is built to work with the ISETCam and ISET3d software repositories.  
+The repository contains tools for estimating fluorescence signals for a variety of biological fluorophores.  The tool is built to work with the ISETCam and ISET3d software repositories. The toolbox is useful for creating the excitation-emission matrices of many different fluorophores.
 
 <p align="center">
 <img src="https://github.com/iset/isetfluorescence/wiki/images/elastin.png" width="384" height="384">
+</p>
+
+The tool is also useful for simulating image systems (illuminants and cameras) that are designed to measure fluorescence quantitatively using non-invasive methods.
+
+<p align="center">
+<img src="https://github.com/iset/isetfluorescence/wiki/images/MCC.jpg" width="384" height="384">
 </p>
 
 ## Origins
