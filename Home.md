@@ -1,5 +1,5 @@
 <p align="center">
-<img src="https://github.com/iset/isetfluorescence/wiki/images/MCC.png" width="512" height="512">
+<img src="https://github.com/iset/isetfluorescence/wiki/images/MCC.jpg" width="512" height="512">
 </p>
 
 
