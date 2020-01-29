@@ -1,3 +1,8 @@
+<p align="center">
+<img src="https://github.com/iset/isetfluorescence/wiki/images/MCC.png" width="512" height="512">
+</p>
+
+
 ## ISETFluorescence
 The repository contains tools for estimating fluorescence signals for a variety of biological fluorophores.  The tool is built to work with the ISETCam and ISET3d software repositories.  
 
